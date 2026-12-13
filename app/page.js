@@ -7,6 +7,7 @@ export default function Page() {
   const [status, setStatus] = useState('대기 중...')
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time WebView detection on mount, behavior unchanged
     setIsWebView(!!window.ReactNativeWebView)
 
     setStatus('🔄 메시지 리스너 등록됨')
